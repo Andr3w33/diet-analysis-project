@@ -1,0 +1,5 @@
+services:
+  analysis-app:
+    image: diet-analysis
+    volumes:
+      - .:/app
